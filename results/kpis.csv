@@ -1,0 +1,11 @@
+,value
+records,50530.0
+expected_records,52560.0
+data_availability_pct,96.14
+energy_mwh,11012.88
+manufacturer_curve_energy_mwh,12566.6
+performance_ratio_pct,87.64
+capacity_factor_pct,34.92
+turbine_availability_pct,94.33
+underperformance_threshold_kw,183.07
+total_lost_mwh,805.81

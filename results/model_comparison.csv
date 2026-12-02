@@ -1,0 +1,4 @@
+model,rmse_kw,mae_kw
+Manufacturer curve,195.5,136.1
+Bin curve (Jan-Sep data),134.2,90.5
+XGBoost (wind + direction),119.2,81.7

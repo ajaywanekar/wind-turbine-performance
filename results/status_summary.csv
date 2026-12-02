@@ -1,0 +1,6 @@
+status,records,share,lost_mwh
+Below cut-in,9895,0.196,0.0
+Curtailed / derated,164,0.003,51.67
+Normal,36194,0.716,0.0
+Stopped / downtime,2302,0.046,461.365
+Underperforming,1975,0.039,292.779
