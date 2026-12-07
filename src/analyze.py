@@ -110,6 +110,7 @@ def main():
         "energy_mwh": energy_mwh, "manufacturer_curve_energy_mwh": theory_mwh,
         "performance_ratio_pct": 100 * energy_mwh / theory_mwh,
         "capacity_factor_pct": 100 * energy_mwh / (RATED_KW / 1000 * hours),
+        "capacity_factor_recorded_hours_pct": 100 * energy_mwh / (RATED_KW / 1000 * len(d) * H),
         "turbine_availability_pct": 100 * (1 - (d.status == "Stopped / downtime").sum() / running.sum()),
         "underperformance_threshold_kw": thr,
         "total_lost_mwh": d.lost_kwh.sum() / 1000,

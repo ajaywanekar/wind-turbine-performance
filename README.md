@@ -9,12 +9,14 @@ Finds where a wind turbine loses energy, using one year of 10-minute SCADA data 
 
 **Live dashboard:** https://ajaywanekar.github.io/wind-turbine-performance/results/dashboard.html
 
+![Power curve coloured by status, and lost energy per month](docs/overview.png)
+
 ## Results
 
 | KPI | Value |
 |---|---|
 | Energy produced | **11,013 MWh** |
-| Capacity factor | **34.9%** |
+| Capacity factor | **34.9%** (36.3% counting only the hours with data) |
 | Availability (when wind ≥ cut-in) | **94.3%** |
 | Energy lost to stops, underperformance and curtailment | **806 MWh**: stops 461, underperformance 293, curtailment 52 |
 | SCADA data completeness | 96.1%, with 2,030 of 52,560 records missing |
@@ -48,7 +50,7 @@ Finds where a wind turbine loses energy, using one year of 10-minute SCADA data 
 
 - **One turbine, one year, no alarm logs.** The labels are based on the data and need checking against O&M records.
 - **No air-density or turbulence correction.** IEC power-curve testing also normalises for air density.
-- **The capacity factor counts the hours with missing data as zero output.**
+- **The headline capacity factor counts the hours with missing data as zero output.** Counting only the recorded hours gives 36.3%; the true value lies between the two.
 
 ## Data and run
 
@@ -58,6 +60,10 @@ Data: the public "Wind Turbine SCADA Dataset" (Kaggle, berkerisen; columns: Date
 pip install -r requirements.txt
 python src/analyze.py      # -> results/*.csv
 python src/dashboard.py    # -> results/dashboard.html
+python src/plots.py        # -> docs/overview.png
+pip install pytest && pytest -q   # unit tests (no data needed)
 ```
 
-Author: Ajay Devidas Wanekar (M.Tech Energy Science and Technology, IIT Hyderabad; B.E. Electrical Engineering)
+Tests run automatically on GitHub Actions for every push.
+
+Author: Ajay Devidas Wanekar (M.Tech Energy Science and Technology, IIT Hyderabad; B.E. Electrical Engineering). Licence: MIT.

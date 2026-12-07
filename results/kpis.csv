@@ -6,6 +6,7 @@ energy_mwh,11012.88
 manufacturer_curve_energy_mwh,12566.6
 performance_ratio_pct,87.64
 capacity_factor_pct,34.92
+capacity_factor_recorded_hours_pct,36.32
 turbine_availability_pct,94.33
 underperformance_threshold_kw,183.07
 total_lost_mwh,805.81

@@ -1,3 +1,4 @@
 data_raw/
 results/records_labelled.csv.gz
 __pycache__/
+.pytest_cache/
